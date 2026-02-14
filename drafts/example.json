@@ -1,0 +1,47 @@
+{
+  "metadata": {
+    "slug": "example",
+    "pageId": "4lbgw0WDTZtOAOBuU1gPhs",
+    "title": "Example Page",
+    "savedBy": "2",
+    "savedAt": "2026-02-14T07:44:36.047Z",
+    "lastModified": "2026-02-14T08:37:00.564Z"
+  },
+  "page": {
+    "pageId": "4lbgw0WDTZtOAOBuU1gPhs",
+    "slug": "example",
+    "title": "Example Page",
+    "sections": [
+      {
+        "id": "section-1",
+        "type": "hero",
+        "props": {
+          "title": "Welcome to Page Studio",
+          "subtitle": "Edit and publish pages easily",
+          "ctaLabel": "Get Started",
+          "ctaUrl": "https://example.com"
+        }
+      },
+      {
+        "id": "section-1771057995767",
+        "type": "featureGrid",
+        "props": {
+          "features": [
+            {
+              "title": "Feature",
+              "description": "Feature description"
+            }
+          ]
+        }
+      },
+      {
+        "id": "section-1771058183284",
+        "type": "testimonial",
+        "props": {
+          "quote": "Testimonial quote",
+          "author": "Author Name"
+        }
+      }
+    ]
+  }
+}
