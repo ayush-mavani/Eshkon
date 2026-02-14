@@ -58,6 +58,8 @@ class ContentfulAdapter {
 
   constructor(usePreview: boolean = false) {
     this.usePreview = usePreview;
+    // Lazy initialization - clients are created when needed
+    // This prevents errors during build if env vars are missing
     
     // Validate configuration before creating client
     validateConfig(usePreview);

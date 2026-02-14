@@ -6,6 +6,7 @@
 'use client';
 
 import React from 'react';
+import Image from 'next/image';
 import { SectionComponentProps } from '@/lib/sectionRegistry';
 import { TestimonialProps } from '@/types';
 
@@ -27,9 +28,11 @@ export function TestimonialSection({ section, isPreview = false }: SectionCompon
         </blockquote>
         <footer className="flex items-center gap-4">
           {props?.avatar && (
-            <img
+            <Image
               src={props.avatar}
               alt={`${author} avatar`}
+              width={64}
+              height={64}
               className="w-16 h-16 rounded-full"
             />
           )}

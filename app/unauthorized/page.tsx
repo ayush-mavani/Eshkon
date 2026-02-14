@@ -13,7 +13,7 @@ export default function UnauthorizedPage() {
         <div className="max-w-md text-center">
           <h2 className="text-3xl font-bold mb-4">Unauthorized</h2>
           <p className="text-muted-foreground mb-6">
-            You don't have permission to access this resource.
+            You don&apos;t have permission to access this resource.
           </p>
           <div className="flex gap-2 justify-center">
             <Button asChild>
